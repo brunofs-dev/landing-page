@@ -1,0 +1,152 @@
+body {
+    h1, h2, h3 {
+        font-family: var(--titles);
+        color: #FFF;
+        font-size: 700;;
+        display: flex;
+        justify-content: center;
+    }
+
+    p {
+        font-family: var(--text);
+        color: #FFF;
+    }  
+}
+
+.header {
+    background-color: var(--color-top);
+    color: #FFF;
+    height: 20vh;
+}
+
+.container {
+    display: flex;
+    padding: 1.5rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.informacoes {
+    color: #FFF;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.sobre {
+    background-color: var(--color-top);
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre-descricao {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    
+}
+
+.sobre-descricao img {
+    width: 20%;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: 5rem;
+}
+
+.sobre-mim {
+    background-color: rgba(00, 00, 99, 0.3);
+    width: 50%;
+    margin-left: 10rem;
+    padding: 5rem;
+    border-radius: 15px;
+}
+
+.portfolio-section {
+    background-color: var(--color-center);
+    height: 100vh;
+}
+
+.portfolio-container {
+    position: relative;
+    width: 100%;
+    max-width: 990px;
+    margin: 0 auto;
+}
+
+.portfolio-carrossel {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 350px;
+    gap: 20px;
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+
+.portfolio-item {
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 30rem;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.carrossel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #FFF;
+    padding: 12px 16px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background .5s ease;
+}
+
+.prev-btn {
+    left: -50px;
+}
+
+.next-btn {
+    right: -50px;
+}
+
+.carrossel-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-50%) scale(1.15);
+}
+
+.contato {
+    background-color: var(--color-base);
+    text-align: center;
+    padding: 2.5rem ;
+}
+
+.contato h2 {
+    margin-bottom: 1.25rem;
+}
+
+.contato a {
+    padding: 1rem;
+    font-size: 2.5rem;
+    color: #FFF;
+    transition: transform .3s ease, color .3s ease;
+}
+
+.contato a:hover {
+    color: #AABBFF;
+    transform: scale(1.2);
+}

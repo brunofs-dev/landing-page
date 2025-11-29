@@ -1,0 +1,50 @@
+@media (max-width: 576px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .informacoes {
+        margin-top: 1rem;
+    }
+
+    .sobre {
+        height: auto;
+        padding: 2rem 0;
+    }
+
+    .sobre-descricao {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .sobre-descricao img {
+        width: 50%;
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+
+    .sobre-mim {
+        width: 90%;
+        margin-left: 0;
+        padding: 2rem;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+
+    .portfolio-section {
+        height: auto;
+        padding: 2rem;
+    }
+
+    .portfolio-container {
+        max-width: 100%;
+        padding: 0 1rem;
+    }
+
+    .portfolio-carrossel {
+        grid-auto-columns: 80%;
+        justify-content: start;
+    }
+}
